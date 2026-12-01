@@ -2,13 +2,13 @@
 
 **프로스피 2026의 에디트 팀(쉐어 받은 오리지널 팀 포함)을 스타플레이어에서 쓸 수 있게 해 주는 Windows용 로컬 프로그램입니다.** 진행 중인 스타플레이어 세이브의 팀을 에디트 팀으로 바꾸거나(v1.3~), 에디트 팀을 NPB 팀 베이스로 변환해 참가 팀으로 넣을 수 있습니다.
 
-현재 공개 버전: **v1.3.15**
+현재 공개 버전: **v1.3.16**
 
 📖 **사진으로 보는 사용법**: https://claude.ai/artifact/49k2JCHfaS1fBiYjkw8S6M (패처 헤더의 [사용법] 버튼으로도 열림)
 
 [최신 버전 다운로드](https://github.com/unknownnono/ProspiStarPlayerPatcher/releases/latest)
 
-> 다운로드 페이지의 **Assets**에서 `ProspiStarPlayerPatcher_v1.3.15_Windows.zip`을 받으세요. GitHub가 자동으로 제공하는 `Source code (zip)`과 `Source code (tar.gz)`는 실행 프로그램이 아닙니다.
+> 다운로드 페이지의 **Assets**에서 `ProspiStarPlayerPatcher_v1.3.16_Windows.zip`을 받으세요. GitHub가 자동으로 제공하는 `Source code (zip)`과 `Source code (tar.gz)`는 실행 프로그램이 아닙니다.
 
 ![스크린샷](screenshot.png)
 
@@ -35,6 +35,10 @@
 
 - 메인 화면에서 **[스타플레이어 전체 팀 해설 자동 적용]**을 켜면 에디트 팀에 저장된 일본어 해설명을 읽어 팀 호칭 음성에 자동 적용합니다.
 - 진행 세이브 백업: `문서\프로스피2026 에디트팀 패처 백업\<스팀ID>\스타플레이어 진행세이브\`, 편집 창의 [백업에서 되돌리기]로 복원.
+
+### v1.3.16 새 기능
+
+- **업데이트 내역 안내**: 새 버전 알림 창에서 바뀐 점을 보고 설치. 업데이트 후 처음 켜면 지난번 쓰던 버전 이후 바뀐 점을 한 번 보여 주고, 헤더 [업데이트 내역]으로 다시 볼 수 있습니다.
 
 ### v1.3.15 새 기능
 
